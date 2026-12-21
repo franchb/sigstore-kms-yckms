@@ -9,7 +9,7 @@ require (
 	github.com/sigstore/sigstore v1.11.4
 	github.com/yandex-cloud/go-genproto v0.131.0
 	github.com/yandex-cloud/go-sdk v0.41.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 )
 
 require (
